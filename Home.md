@@ -2,9 +2,9 @@
 
 ## Discords
 
-[PolyPixel Plaza](https://discord.gg/6r3EbveXhZ)
+<a href="https://discord.gg/6r3EbveXhZ"><img src="https://cdn.discordapp.com/icons/1014824047240028231/d0a4a5eb043b0480523c98aad11b17d1.webp" width="64" height="64"></a> [PolyPixel Plaza](https://discord.gg/6r3EbveXhZ)
 
-[PS1 Graphics Discord](https://discord.gg/VqPZXACT2F)
+<a href="https://discord.gg/VqPZXACT2F"><img src="https://cdn.discordapp.com/icons/750348125570596984/a_4d502bb47c57564ee5d9ad37040ceb72.gif" width="64" height="64"></a> [PS1 Graphics Discord](https://discord.gg/VqPZXACT2F)
 
 ## Tool Guides
 
