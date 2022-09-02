@@ -80,7 +80,7 @@ Some listed twice if they apply to multiple tools!
 
 [About pixel textures in regards to Low Poly 3-D modeling](https://redalchemy.tumblr.com/post/158491239248/about-pixel-textures-in-regards-to-low-poly-3-d) by RedAlchemy
 
-<a href="https://redalchemy.tumblr.com/post/158491239248/about-pixel-textures-in-regards-to-low-poly-3-d"><img src="https://64.media.tumblr.com/c8fd36ed64b3969bc14518c039dd063d/tumblr_inline_omxkovtsR01rdntr5_1280.png" width="256" height="114"></a>
+<a href="https://redalchemy.tumblr.com/post/158491239248/about-pixel-textures-in-regards-to-low-poly-3-d"><img src="https://64.media.tumblr.com/c8fd36ed64b3969bc14518c039dd063d/tumblr_inline_omxkovtsR01rdntr5_1280.png" width="256" height="144"></a>
 
 [Creating Characters](https://leafthief.itch.io/turnpike-north/devlog/212151/creating-characters) (Turnpike North) by leafthief
 
