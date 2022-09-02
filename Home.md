@@ -1,4 +1,4 @@
-# Polypixel Resources!
+# PolyPixel Resources!
 
 ## Discords
 
