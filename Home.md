@@ -35,7 +35,7 @@ Some listed twice if they apply to multiple tools!
 
 ### Unity
 
-[https://www.youtube.com/watch?v=JZDlCuIpq9I](Unity Shader Graph - Pixel Art VFX Tutorial) by Gabriel Aguiar Prod.
+[Unity Shader Graph - Pixel Art VFX Tutorial](https://www.youtube.com/watch?v=JZDlCuIpq9I) by Gabriel Aguiar Prod.
 
 ## Process/TImelapse Videos
 
