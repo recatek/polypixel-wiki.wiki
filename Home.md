@@ -33,3 +33,18 @@ Some listed twice if they apply to multiple tools!
 
 [How to correctly scale and texture pixel art in Clip Studio Paint](youtube.com/watch?v=LgDA3RqbgCY)
 
+### Unity
+
+[https://www.youtube.com/watch?v=JZDlCuIpq9I](Unity Shader Graph - Pixel Art VFX Tutorial) by Gabriel Aguiar Prod.
+
+## Process/TImelapse Videos
+
+[Honda Motocompo - Lowpoly & Pixelart Timelapse.mp4](https://www.dropbox.com/s/23ebw2ax17on2kn/Honda%20Motocompo%20-%20Lowpoly%20%26%20Pixelart%20Timelapse.mp4?dl=0) by lampysprites
+
+[My Pixel Art Modeling Process](https://www.youtube.com/watch?v=vWmfeYQ8hTg) by NotDead/Bevan Mckechnie
+
+[Pixel Flower Pot - Making of](https://www.youtube.com/watch?v=J72MsCRPtGM) by AtskaHeart
+
+[Low Poly Pixel Art: Strawberry plant making of](https://www.youtube.com/watch?v=JmFvge8idzo) by AtskaHeart
+
+
