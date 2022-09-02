@@ -1,16 +1,14 @@
-# PolyPixel Resources!
-
-## Discords
+# Discords
 
 <a href="https://discord.gg/6r3EbveXhZ"><img src="https://cdn.discordapp.com/icons/1014824047240028231/d0a4a5eb043b0480523c98aad11b17d1.webp" width="64" height="64"></a> [PolyPixel Plaza](https://discord.gg/6r3EbveXhZ)
 
 <a href="https://discord.gg/VqPZXACT2F"><img src="https://cdn.discordapp.com/icons/750348125570596984/a_4d502bb47c57564ee5d9ad37040ceb72.gif" width="64" height="64"></a> [PS1 Graphics Discord](https://discord.gg/VqPZXACT2F)
 
-## Tool Guides
+# Tool Guides
 
 Some listed twice if they apply to multiple tools!
 
-### Aseprite
+## Aseprite
 
 [Tutorial - Lowpoly Pixel usando Blender y Aseprite](https://www.youtube.com/watch?v=L4djRcxqmZQ) by Lyud
 
@@ -20,7 +18,7 @@ Some listed twice if they apply to multiple tools!
 
 <a href="https://www.youtube.com/watch?v=70wyQhKyxFw"><img src="https://i3.ytimg.com/vi/70wyQhKyxFw/maxresdefault.jpg" width="256" height="144"></a>
 
-### Blender
+## Blender
 
 [Pixel Perfect Texture & Easy Unwrapping!](https://www.youtube.com/watch?v=RQVAUaSUP-k) by MortMort
 
@@ -42,25 +40,25 @@ Some listed twice if they apply to multiple tools!
 
 <a href="https://www.youtube.com/watch?v=7RgV4RwWZ-w"><img src="https://i3.ytimg.com/vi/7RgV4RwWZ-w/maxresdefault.jpg" width="256" height="144"></a>
 
-### Blockbench
+## Blockbench
 
 [How to Create LOW POLY 3D MODELS | Tutorial](https://www.youtube.com/watch?v=WbyCbA1c8BM) by Blockbench
 
 <a href="https://www.youtube.com/watch?v=WbyCbA1c8BM"><img src="https://i3.ytimg.com/vi/WbyCbA1c8BM/maxresdefault.jpg" width="256" height="144"></a>
 
-### Clip Studio Paint
+## Clip Studio Paint
 
 [How to correctly scale and texture pixel art in Clip Studio Paint](https://www.youtube.com/watch?v=LgDA3RqbgCY)
 
 <a href="https://www.youtube.com/watch?v=LgDA3RqbgCY"><img src="https://i3.ytimg.com/vi/LgDA3RqbgCY/maxresdefault.jpg" width="256" height="144"></a>
 
-### Unity
+## Unity
 
 [Unity Shader Graph - Pixel Art VFX Tutorial](https://www.youtube.com/watch?v=JZDlCuIpq9I) by Gabriel Aguiar Prod.
 
 <a href="https://www.youtube.com/watch?v=JZDlCuIpq9I"><img src="https://i3.ytimg.com/vi/JZDlCuIpq9I/maxresdefault.jpg" width="256" height="144"></a>
 
-## Process/TImelapse Videos
+# Process/TImelapse Videos
 
 [My Pixel Art Modeling Process](https://www.youtube.com/watch?v=vWmfeYQ8hTg) by NotDead/Bevan Mckechnie
 
@@ -74,7 +72,7 @@ Some listed twice if they apply to multiple tools!
 
 <a href="https://www.youtube.com/watch?v=JmFvge8idzo"><img src="https://i3.ytimg.com/vi/JmFvge8idzo/maxresdefault.jpg" width="256" height="144"></a>
 
-## Technique
+# Technique
 
 [A Guide to Polygon Pixel Characters](https://github.com/recatek/polypixel-wiki/blob/main/resources/A_Guide_to_Polygon_Pixel_Characters.pdf) by Henry Leutece
 
