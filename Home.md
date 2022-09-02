@@ -1,5 +1,10 @@
 # Polypixel Resources!
 
+## Discords
+
+[PolyPixel Plaza](https://discord.gg/6r3EbveXhZ)
+
+[PS1 Graphics Discord](https://discord.gg/VqPZXACT2F)
 
 ## Tool Guides
 
