@@ -86,4 +86,10 @@ Some listed twice if they apply to multiple tools!
 
 <a href="https://leafthief.itch.io/turnpike-north/devlog/212151/creating-characters"><img src="https://img.itch.zone/aW1nLzQ5NTc3MDQucG5n/original/BbfxPA.png" width="168" height="113"></a>
 
+[Normal Maps for Pixel Art](https://www.youtube.com/watch?v=gUkY8ZoRfuQ)
+
+<a href="https://www.youtube.com/watch?v=gUkY8ZoRfuQ"><img src="https://i3.ytimg.com/vi/gUkY8ZoRfuQ/maxresdefault.jpg" width="256" height="144"></a>
+
+
+
 
